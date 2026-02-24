@@ -1,3 +1,7 @@
 spring:
   application:
     name: demo-multipart-4-0-3
+# this solves the 413 error
+#server:
+#  tomcat:
+#    max-part-count: 11
